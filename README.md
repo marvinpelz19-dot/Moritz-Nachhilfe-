@@ -8,3 +8,4 @@ Materialien für die Nachhilfe.
 - [Spickzettel Gedichtanalyse](Englisch-Q2/Spickzettel-Gedichtanalyse.md): Cheat Sheet auf vier Seiten: Aufbau, Wirkungsvokabular, Stilmittel, Epoche, Beispiel mit Lösung ([PDF zum Drucken](Englisch-Q2/Spickzettel-Gedichtanalyse.pdf))
 - [Romantik-Lernlandkarte (PDF)](Englisch-Q2/Romantik-Lernlandkarte.pdf): gestaltete Mindmap nach den sechs Leitideen, je Idee „Wenn, Dann, Mittel, Wirkung" mit Beispiel, Lösung und Vokabeln, dazu Werkzeugkasten und Selbsttest
 - [Analyse-Spickzettel (PDF)](Englisch-Q2/Analyse-Spickzettel.pdf): vier gestaltete Seiten zu Vorgehen, Operatoren, typischen Analysefragen, Satzbaukasten und Satzmustern
+- [Musteranalyse „Lines Written in Early Spring" (PDF)](Englisch-Q2/Musteranalyse-Early-Spring.pdf): Wordsworth-Gedicht mit Übersetzungshilfen, Vorarbeit, vollständige englische Analyse mit Begründung zu jedem Absatz
