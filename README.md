@@ -6,3 +6,4 @@ Materialien für die Nachhilfe.
 
 - [Gedichtanalyse – Schwerpunkt Romantik](Englisch-Q2/Gedichtanalyse-Romantik.md): Methode, Stilmittel, Wirkung beschreiben, Epochenwissen, Beispielgedichte mit Analyse, Musteranalyse, Übungen ([PDF zum Drucken](Englisch-Q2/Gedichtanalyse-Romantik.pdf))
 - [Spickzettel Gedichtanalyse](Englisch-Q2/Spickzettel-Gedichtanalyse.md): Cheat Sheet auf vier Seiten: Aufbau, Wirkungsvokabular, Stilmittel, Epoche, Beispiel mit Lösung ([PDF zum Drucken](Englisch-Q2/Spickzettel-Gedichtanalyse.pdf))
+- [Romantik-Lernlandkarte (PDF)](Englisch-Q2/Romantik-Lernlandkarte.pdf): gestaltete Mindmap nach den sechs Leitideen – je Idee „Wenn → Dann → Mittel → Wirkung" mit Beispiel, Lösung und Vokabeln
