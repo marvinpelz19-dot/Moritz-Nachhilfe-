@@ -10,3 +10,10 @@ Materialien für die Nachhilfe.
 - [Analyse-Spickzettel (PDF)](Englisch-Q2/Analyse-Spickzettel.pdf): vier gestaltete Seiten zu Vorgehen, Operatoren, typischen Analysefragen, Satzbaukasten und Satzmustern
 - [Musteranalyse „Lines Written in Early Spring" (PDF)](Englisch-Q2/Musteranalyse-Early-Spring.pdf): Wordsworth-Gedicht mit Übersetzungshilfen, Vorarbeit, vollständige englische Analyse mit Begründung zu jedem Absatz
 - [Arbeitsblatt „Lines Written in Early Spring" (PDF)](Englisch-Q2/Arbeitsblatt-Early-Spring.pdf): nur Gedicht mit Übersetzungshilfen und drei Aufgaben, zum Vorabschicken
+
+## Deutsch (Klasse 8/9)
+
+Friedrich Dürrenmatt: „Der Richter und sein Henker"
+
+- [Lernmappe (PDF)](Deutsch/Richter-und-Henker-Lernmappe.pdf): Überblick mit Figurenkonstellation, Zeitstrahl und Aufbau, alle 21 Kapitel mit Zusammenfassung, Bärlachs Plan und die Beweiskette, Figurenblätter nach dem Schema der erweiterten Charakterisierung, Themen und Motive, Schreibhilfen für Teil A und Teil B, Selbsttest
+- [Beispiel-Klassenarbeit (PDF)](Deutsch/Richter-und-Henker-Klassenarbeit.pdf): Aufgabenblatt (Charakterisierung Tschanz zu Kapitel 14, Teil B Beurteilung), weitere Übungsaufgaben, Tipps für die 90 Minuten, Erwartungshorizont mit Punkten, Musterlösung mit Begründung zu jedem Absatz
