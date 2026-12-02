@@ -16,4 +16,4 @@ Materialien für die Nachhilfe.
 Friedrich Dürrenmatt: „Der Richter und sein Henker"
 
 - [Lernmappe (PDF)](Deutsch/Richter-und-Henker-Lernmappe.pdf): Überblick mit Figurenkonstellation, Zeitstrahl und Aufbau, alle 21 Kapitel mit Zusammenfassung, Bärlachs Plan und die Beweiskette, Figurenblätter nach dem Schema der erweiterten Charakterisierung, Themen und Motive, Schreibhilfen für Teil A und Teil B, Selbsttest
-- [Beispiel-Klassenarbeit (PDF)](Deutsch/Richter-und-Henker-Klassenarbeit.pdf): Aufgabenblatt (Charakterisierung Tschanz zu Kapitel 14, Teil B Beurteilung), weitere Übungsaufgaben, Tipps für die 90 Minuten, Erwartungshorizont mit Punkten, Musterlösung mit Begründung zu jedem Absatz
+- [Probearbeiten (PDF)](Deutsch/Richter-und-Henker-Probearbeiten.pdf): drei Probearbeiten in einfacher Sprache, jeweils mit Aufgabenblatt und Musterlösung mit Begründung zu jedem Absatz (Kapitel 14 Streit im Auto, Kapitel 20 Abendessen, Kapitel 6 Hund), dazu Überblick über typische Aufgaben, Tipps für die 90 Minuten und Bewertungsvorschlag mit Punkten
